@@ -4,7 +4,7 @@ import dotenv from "dotenv";
 import cors from "cors";
 
 import bookRoute from "./route/book.route.js";
-
+import userRoute from "./route/user.route.js";
 const app = express();
 app.use(cors());
 dotenv.config();
@@ -16,6 +16,7 @@ app.use(express.json());
 
 //Routes
 app.use("/book", bookRoute);
+app.use("/user", userRoute);
 
 try {
   mongoose.connect(URI);
