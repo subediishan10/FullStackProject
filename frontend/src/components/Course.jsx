@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import list from "../../public/list.json";
+
 import Cards from "./Cards";
 import axios from "axios";
 import { Link } from "react-router-dom";
